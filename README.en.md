@@ -28,7 +28,7 @@ Market-data collection, normalized snapshots, read-only demo-account observation
 
 ### [Job Filter](https://github.com/shanghe000/job_filter)
 
-A local-first desktop and command-line tool for Chinese civil-service job spreadsheets. It preserves the source file and provides synthetic examples, clear workbook limits, tests, and desktop packages. MIT licensed.
+A local-first desktop and command-line tool for Chinese civil-service job spreadsheets. It preserves the source file and provides synthetic examples, clear workbook limits, tests, and desktop packages. Licensed under [MITNC-1.0](https://github.com/shanghe000/job_filter/blob/main/LICENSE).
 
 [English guide](https://github.com/shanghe000/job_filter/blob/main/README.en.md) · [Downloads](https://github.com/shanghe000/job_filter/releases) · [Examples](https://github.com/shanghe000/job_filter/tree/main/examples)
 
@@ -47,3 +47,5 @@ A lightweight starting point for consistent project documentation, contribution 
 Start with a useful example. State the limits. Verify important behavior. Ship in small steps. Listen to concrete feedback.
 
 Questions and contributions are welcome through the relevant repository's Issues. Forks are learning references and upstream work, not original projects of mine.
+
+Original content in this profile is licensed under [MITNC-1.0](LICENSE). See [artwork credits](assets/README.md) for the font license.

@@ -55,5 +55,5 @@ PNG 是对应 SVG 的浏览器渲染导出，更新 SVG 后需一并导出。
 
 ## 来源与许可
 
-品牌几何、排版和脚本沿用本仓库的 [MIT 许可](../../LICENSE)。
+品牌几何、排版和脚本沿用本仓库的 [MITNC-1.0 许可](../../LICENSE)。
 Space Grotesk 字体来源及 [SIL Open Font License](../fonts/OFL.txt) 保留在 `assets/fonts/`。

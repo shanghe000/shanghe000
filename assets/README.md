@@ -9,4 +9,4 @@ The wordmark and tagline are outlined from Space Grotesk, by Florian Karsten,
 distributed under the [SIL Open Font License](fonts/OFL.txt).
 Font source: [Google Fonts](https://github.com/google/fonts/tree/main/ofl/spacegrotesk).
 
-The rest of the artwork is covered by this repository's MIT license.
+The rest of the artwork is covered by this repository's [MITNC-1.0 license](../LICENSE).
