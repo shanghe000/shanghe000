@@ -46,7 +46,7 @@
 
 ### [Job Filter · 公考职位表筛选器](https://github.com/shanghe000/job_filter)
 
-从一整份 Excel 职位表中，筛出值得逐条核对的候选岗位。**离线运行、保留原件、MIT 许可**。
+从一整份 Excel 职位表中，筛出值得逐条核对的候选岗位。**离线运行、保留原件、[MITNC-1.0 许可](https://github.com/shanghe000/job_filter/blob/main/LICENSE)**。
 
 <a href="https://github.com/shanghe000/job_filter"><img src="https://raw.githubusercontent.com/shanghe000/job_filter/main/docs/images/desktop.png" width="100%" alt="Job Filter 实际桌面界面：文件选择、个人条件、筛选与另存为" /></a>
 
@@ -54,7 +54,7 @@
 
 桌面界面与命令行均可使用。筛选结果仅供初筛，正式报名前需要人工核对原始条件。
 
-### [Open Source Starter · 开源起步模板](https://github.com/shanghe000/open-source-starter)
+### [Open Source Starter · 项目起步模板](https://github.com/shanghe000/open-source-starter)
 
 把重复的准备工作做好：项目说明、贡献入口、社区规范、自动检查、维护指引与发布草稿。
 新项目可以从同一套习惯开始，再加入自己的测试与构建。
@@ -76,4 +76,4 @@
 
 欢迎到具体项目的 Issues 交流。Fork 用于学习和跟进上游，原作者与许可见各仓库说明。
 
-<p align="center"><sub>Build. Share. Repeat. · <a href="./assets/brand/README.md">Brand kit</a></sub></p>
+<p align="center"><sub>Build. Share. Repeat. · <a href="./assets/brand/README.md">Brand kit</a> · <a href="./LICENSE">MITNC-1.0</a></sub></p>
